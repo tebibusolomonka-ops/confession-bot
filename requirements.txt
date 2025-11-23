@@ -1,0 +1,1 @@
+python-telegram-bot httpx==0.27.0 gradio==5.5.0 spaces
